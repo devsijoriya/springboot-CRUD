@@ -2,7 +2,6 @@ package com.studentDemo.demo.ServiceImpl;
 
 import java.util.UUID;
 
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import com.studentDemo.demo.DTO.StudentRequestDTO;
@@ -15,7 +14,6 @@ import com.studentDemo.demo.Service.studentService;
 public class studentServiceImpl implements studentService {
     public studentRepository studentrepository;
 
-    @Autowired
     public studentServiceImpl(studentRepository studentrepository) {
         this.studentrepository = studentrepository;
     }
